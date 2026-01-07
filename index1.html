@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>カウントダウン</title>
+<style>
+  body {
+    text-align: center;
+    font-family: Arial;
+    margin-top: 100px;
+  }
+  #count {
+    font-size: 80px;
+  }
+</style>
+</head>
+<body>
+
+
+<h1>カウントダウン</h1>
+<div id="count">10</div>
+
+
+<script>
+let count = 10;
+
+
+const timer = setInterval(() => {
+  document.getElementById("count").textContent = count;
+  count--;
+
+
+  if (count < 0) {
+    clearInterval(timer);
+    document.getElementById("count").textContent = "スタート！🎉";
+  }
+}, 1000);
+</script>
+
+
+</body>
+</html>
